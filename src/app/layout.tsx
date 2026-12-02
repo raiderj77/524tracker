@@ -229,6 +229,7 @@ export default function RootLayout({
             />
           </>
         )}
+        <script defer src="https://yfd-umami.vercel.app/script.js" data-website-id="c2133ab8-bac8-4126-ace4-dce2df04273a"></script>
       </head>
       <body className="antialiased font-body">
         <Header />
