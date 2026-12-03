@@ -15,6 +15,7 @@ const trustLinks = [
   { href: '/about', label: 'About the Publisher' },
   { href: '/contact', label: 'Corrections & Contact' },
   { href: '/privacy', label: 'Privacy Policy' },
+  { href: '/cookies', label: 'Cookie Policy' },
   { href: '/accessibility', label: 'Accessibility' },
   { href: '/terms', label: 'Terms of Service' },
 ];
