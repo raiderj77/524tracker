@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/about',
     '/accessibility',
     '/privacy',
+    '/cookies',
     '/terms',
     '/contact',
     '/spend-tracker',
