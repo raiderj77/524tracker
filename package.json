@@ -7,8 +7,8 @@
     "node": ">=20.9.0"
   },
   "overrides": {
-    "postcss": "8.5.23",
-    "sharp": "0.35.5",
+    "postcss": "8.5.34",
+    "sharp": "0.35.6",
     "braces": "npm:@dieub/braces-depth-guard@3.0.3-pn.3",
     "minimatch": "^11.0.1"
   },
